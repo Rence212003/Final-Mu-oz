@@ -1,0 +1,31 @@
+.addons-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.addons-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.addon-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+  width: 150px;
+}
+
+.addon-controls {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.total {
+  margin-top: 20px;
+  font-weight: bold;
+}

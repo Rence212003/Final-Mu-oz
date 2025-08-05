@@ -1,0 +1,42 @@
+.landing-page-new {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #dbeafe, #f0f9ff);
+  padding: 2rem;
+}
+
+.hero-glass-container {
+  display: flex;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  gap: 2rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+ 
+.text-section {
+  flex: 1;
+}
+
+.info-section {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.start-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
